@@ -1,6 +1,7 @@
 {
   "extends": "../../tsconfig.test.json",
   "compilerOptions": {
+    "lib": ["ESNext", "DOM"],
     "types": ["vitest/globals", "@playwright/test"]
   },
   "include": ["src/**/*", "__tests__/**/*", "e2e/**/*"]
