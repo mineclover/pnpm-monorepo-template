@@ -38,7 +38,7 @@
     "build:watch": "pnpm build --watch",
     "check:exports": "attw --pack .",
     "test": "vitest run",
-    "test:unit": "vitest --project unit run",
-    "test:integration": "vitest --project integration run"
+    "test:unit": "vitest run __tests__/unit",
+    "test:integration": "vitest run __tests__/integration"
   }
 }

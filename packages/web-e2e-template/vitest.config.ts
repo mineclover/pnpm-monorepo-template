@@ -1,3 +1,4 @@
+import { playwright } from '@vitest/browser-playwright'
 import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
@@ -5,8 +6,13 @@ export default defineConfig({
     // 브라우저 모드 활성화 - 실제 브라우저 환경에서 DOM 테스트
     browser: {
       enabled: true,
-      name: 'chromium',
-      provider: 'playwright',
+      provider: playwright(),
+      instances: [
+        {
+          browser: 'chromium',
+          name: 'chromium',
+        },
+      ],
     },
     // 테스트 파일 패턴
     include: ['__tests__/**/*.test.ts', '__tests__/**/*.spec.ts'],

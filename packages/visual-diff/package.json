@@ -39,15 +39,15 @@
     "build": "tsup ./src/index.ts --tsconfig ./tsconfig.build.json --config ../../tsup.config.ts",
     "build:watch": "pnpm build --watch",
     "test": "vitest run",
-    "test:unit": "vitest --project unit run"
+    "test:unit": "vitest run __tests__/unit"
   },
   "dependencies": {
     "commander": "^14.0.2",
     "sharp": "^0.33.5"
   },
   "devDependencies": {
-    "@types/node": "^24.10.0",
-    "tsx": "^4.20.6",
-    "vitest": "^4.0.6"
+    "@types/node": "^24.10.9",
+    "tsx": "^4.21.0",
+    "vitest": "^4.0.18"
   }
 }
