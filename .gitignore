@@ -292,3 +292,4 @@ build/
 
 # Test results
 __test_results__/
+.pnpm-store/
